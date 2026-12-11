@@ -26,7 +26,8 @@
       "WebFetch",
       "WebSearch",
       "Bash(Precis:*)",
-      "Bash(Precis *)"
+      "Bash(Precis *)",
+      "Bash(/Users/yonatancale/Development/alignment-journal/.tmp.gitignored/panel/merge_on_green.sh:*)"
     ],
     "deny": [],
     "ask": [],
@@ -196,12 +197,16 @@
     }
   },
   "alwaysThinkingEnabled": true,
-  "effortLevel": "xhigh",
+  "effortLevel": "high",
   "modelSettings": {
     "claude-fable-5-1": {
       "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 900000
     }
   },
+  "advisorModel": "fable",
   "awaySummaryEnabled": false,
   "tui": "fullscreen",
   "voice": {
